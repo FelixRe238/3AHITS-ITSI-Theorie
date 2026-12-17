@@ -8,6 +8,8 @@
 
 **Datum: 10.12.2026**
 
+**Titel: Open House – OSINT auf eine Zeitungsredaktion**
+
 **Link zur Aufgabenstellung: https://www.franzmatejka.at/htl/doc/ITSI_3/lab/OpenHouse/OpenHouse_ue.html**
 ---
 
@@ -48,7 +50,7 @@ auf den Pfad gehen sollte.
 
 Der Benutzername "jfrostwood" ist als Autor eingetragen.
 
-Die Datei wurde am 14.11.2025 um 09:42:17 erstellt, der Dateityp ist PDF 1.3 und das Thema ist Thema
+Die Datei wurde am 14.11.2025 um 09:42:17 erstellt, der Dateityp ist PDF 1.3 und das Thema ist 
 Circulation and readership review.
 
 Der Benutzer gehört zu Jamie Frostwood das kann man auf archive.txt nachschauen
@@ -56,7 +58,7 @@ Der Benutzer gehört zu Jamie Frostwood das kann man auf archive.txt nachschauen
 **Übung  2.4 (Profil)**
 
 Angabe | Wert | Quelle
-Name   | Jamie Frostood   |  http://10.10.10.112:8086/team.html
+Name   | Jamie Frostwood   |  http://10.10.10.112:8086/team.html
 Funktion | Feature Editor | http://10.10.10.112:8086/team.html
 Benutzername | jfrostwood | http://10.10.10.112:8086/archive/
 Schreibt für gazette seit | 2019 | http://10.10.10.112:8086/archive/
@@ -66,8 +68,37 @@ Berichtet über | town Council, harbour redevelopment and winter markets | http:
 
 **Übung  2.5 (Spear-Phishing-Mail)**
 
+Ziel: Jamie Frostwood (Feature Editor)
+
+Absender: Eine erstellte mail adresse ähnlich zu den anderen 
+z.B die echte Mail: marguerite.holloway@gazette.thm ändern auf:
+marguerite.holIoway@gazette.thm (kleines l durch großes i getauscht)
+
+Betreff: Dringend: Entwurf eines Artikels zum Town Council
+
+Inhalt:
+Hallo Jamie, Kannst du mir bitte den Artikel zum Town Council hier nochmal hochladen [Link].
+Log dich bitte auf dieser Website mit deiner Email und dem Passwort an. Ich brauche den Artikel bis 16 Uhr.
+
+Was macht diese Mail glaubwürdig:
+- Die gefälschte Mail Adresse
+- Das Thema über das berichtet werden muss passt zu den themen über die Jamie sonst auch berichtet
+
+Es wird vor allem urgency verwendet der Artikel muss bis zu einer gewissen Uhrzeit abgegeben werden.
+
 **Übung  2.6 (Gegenmaßnahmen)**
- 
+
 Keine persönlichen Mails auf der Mitarbeiterseite angeben sondern eine für das ganze team.
-Der in robots.txt angegebene Pfad /archive/ sollte nicht Benutzernamen oder persönliche Daten 
-über das team preisgeben.
+Der in robots.txt angegebene Pfad /archive/ sollte nicht Benutzernamen oder persönliche Daten über das team preisgeben.
+
+**Übung  2.7 (Eigene Dateien)**
+
+Im word Dokument findet man den Autor, wer die Datei zuletzt bearbeitet wann die datei erstellt und bearbeitet wurde
+und generelle infos zum Word dokument(Seitenanzahl, Wortanzahl, ...)
+
+Nach dem Entfernen bleibt nur noch die generellen infos.
+
+Beim Handyfoto steht dabei wann das Foto aufgenommen wurde mit welchem gerät und welche Kamera verwendet wurde, wo das Foto
+gespeichert ist und die Dateigröße sowie die Auflösung.
+
+Nach dem Entfernen bleibt nur noch die Auflösund die Dateigröße und das Erstellungsdatum.
