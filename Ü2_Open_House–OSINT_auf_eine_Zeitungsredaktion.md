@@ -58,6 +58,7 @@ Der Benutzer gehört zu Jamie Frostwood das kann man auf archive.txt nachschauen
 **Übung  2.4 (Profil)**
 
 Angabe | Wert | Quelle
+ ---   | ---  | ---
 Name   | Jamie Frostwood   |  http://10.10.10.112:8086/team.html
 Funktion | Feature Editor | http://10.10.10.112:8086/team.html
 Benutzername | jfrostwood | http://10.10.10.112:8086/archive/
